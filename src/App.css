@@ -1,0 +1,122 @@
+.header {
+    background-color: #172337;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: white;
+}
+.logo,
+.location,
+.language,
+.account,
+.orders {
+    flex-shrink: 0;
+}
+
+/* Logo */
+.logo {
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+    margin: 0;
+    white-space: nowrap;
+}
+
+/* Location */
+.location {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+}
+
+.location p,
+.account p,
+.orders p {
+    font-size: 12px;
+    margin: 0;
+    color: #cccccc;
+}
+
+.location h4,
+.account h4,
+.orders h4 {
+    font-size: 14px;
+    margin: 0;
+}
+
+/* Search */
+.search-box {
+    display: flex;
+    flex: 1;
+    height: 42px;
+    min-width: 100px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    border-radius: 5px 0 0 5px;
+}
+
+.search-box button {
+    background-color: #ffb347;
+    border: none;
+    padding: 0 20px;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 0 5px 5px 0;
+}
+
+/* Language */
+.language select {
+    background-color: #172337;
+    color: white;
+    border: none;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    outline: none;
+    width: 85px;
+}
+
+.language option {
+    background-color: #172337;
+    color: white;
+}
+/* Account and Orders */
+.account,
+.orders {
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+/* Navigation bar */
+
+.navbar {
+    background-color: #263747;
+    padding: 12px 25px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.navbar a:hover {
+    border: 1px solid white;
+    padding: 5px;
+}
+
+
